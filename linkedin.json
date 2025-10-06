@@ -1,0 +1,144 @@
+Based on the comprehensive data I've collected from scrolling through the saved posts and the page text extraction, here is the JSON array of all saved posts with the information available:
+
+[
+  {
+    "title": "Ruby from ion design (YC W24) is the digital employee for product design",
+    "postedBy": "Y Combinator",
+    "postDate": "7h",
+    "image": "Video post with thumbnail showing product demo",
+    "description": "Ruby from ion design (YC W24) is the digital employee for product design. Ruby will improve your product while you sleep— just add her to Slack. She'll: - Run design experiments on your flows - Create new screens to unblock engineers - Do cumbersome design research Congrats on the launch, Samraaj Singh Bath! https://ion.design"
+  },
+  {
+    "title": "Sometimes introductions can feel forced",
+    "postedBy": "Boardy",
+    "postDate": "6d",
+    "image": "Illustrated image with message about introductions",
+    "description": "Sometimes introductions can feel forced. I know when to reach out, when to stay quiet, and how to make the right connections happen without it feeling awkward. Timing beats charm, every time. Need help connecting with the right people? Text me here: https://lnkd.in/g4WnU6HH. Message me for an intro"
+  },
+  {
+    "title": "🚀 The Top Voices in AI + Automation You Should Follow Right Now 🚀",
+    "postedBy": "Solomon Christ",
+    "postDate": "2d",
+    "image": "Grid image showing profile pictures of AI automation influencers",
+    "description": "🚀 The Top Voices in AI + Automation You Should Follow Right Now 🚀 AI + Automation isn't just the future—it's happening right now. And the people driving this movement are worth following closely if you want to stay ahead. Here's my curated list of some of the most powerful voices globally in AI + Automation. These creators, builders, and thought-leaders are shaping the industry with cutting-edge insights, tutorials, and strategies. [List includes: n8n, Nate Herk, Jack Roberts, Aemal Sayer, Alexandra Spalato, Prakarsh Gupta, Yashica Jain, Nadia Privalikhina, Manthan Patel, Oskar Kramarz, The AI Automators, Devin Kearns, Cole Medin, Milan Tahliani, Oumnya Benhassou, Robin van Veen, Simon Coton, Ryan Doser, Solomon Christ AI, Eric Knaus]"
+  },
+  {
+    "title": "This guy literally built Grok CLI from scratch using Grok 4!",
+    "postedBy": "Charly Wargnier",
+    "postDate": "13h",
+    "image": "Screenshot of Grok CLI interface",
+    "description": "This guy literally built Grok CLI from scratch using Grok 4! 🤯 Grok CLI can: ↳ Modify files & run shell commands ↳ Navigate and refactor huge codebases ↳ Persist across turns and even solve complex math/physics problems! Free and open-source. Check out the repo: ↳ https://lnkd.in/eEYgevRe Runs instantly on Replit: ↳ https://lnkd.in/e2f6cXtD"
+  },
+  {
+    "title": "I added +330,213 followers in 1 year on Linkedin",
+    "postedBy": "Ruben Hassid",
+    "postDate": "17h",
+    "image": "Analytics chart showing follower growth",
+    "description": "I added +330,213 followers in 1 year on Linkedin. If I had to do it again, here's (exactly) how: [Comprehensive guide covering: mission finding, writing posts, using Perplexity Research, Pinterest for design, EasyGen.io for captions, and various strategies for LinkedIn growth]"
+  },
+  {
+    "title": "One more open source AI win 🥇",
+    "postedBy": "Julien Chaumond",
+    "postDate": "8h",
+    "image": "Video demo of opencode + GLM 4.6",
+    "description": "One more open source AI win 🥇 opencode + GLM 4.6 is basically Claude Code (I'm using it all day), but insanely cheap + better TUI. And you can use it with your Hugging Face token now 🔥"
+  },
+  {
+    "title": "This week, OpenAI's GDP-val paper tested LLMs in very hard tasks",
+    "postedBy": "Sean Kruzel",
+    "postDate": "4h",
+    "image": "Chart/graph from OpenAI paper showing completion rates",
+    "description": "This week, OpenAI's GDP-val paper tested LLMs in very hard tasks across the US economy. The headline: an impressive 47.6% completion rate. The buried insight: performance ranges from 17% to 81% depending on occupation. That gap reveals something critical about the future of automation and how vertical AI companies should be building their Agents. [Analysis of where AI excels vs. struggles with specialized software and domain expertise]"
+  },
+  {
+    "title": "BREAKING: OpenAI made prompts for ChatGPT",
+    "postedBy": "Ruben Hassid",
+    "postDate": "3d",
+    "image": "OpenAI ChatGPT Prompt Pack promotional image",
+    "description": "BREAKING: OpenAI made prompts for ChatGPT. 9 prompt packs are available, per role: → ChatGPT for IT → ChatGPT for HR → ChatGPT for sales → ChatGPT for product → ChatGPT for any role → ChatGPT for managers → ChatGPT for engineers → ChatGPT for executives → ChatGPT for customer success. OpenAI released an official 'Prompt Pack' for ChatGPT →"
+  },
+  {
+    "title": "Announcing Turbo Flow Claude Wizard Alpha 1.0.1!",
+    "postedBy": "Marcus Patman",
+    "postDate": "1d",
+    "image": "Turbo Flow logo/branding image",
+    "description": "Announcing Turbo Flow Claude Wizard Alpha 1.0.1! Advanced Agentic Development Environment Utility for use with Turbo Flow Claude. This is a Claude.MD generator a simple shell script to use as a configuration companion for Turbo Flow Claude. It clones down the Claude Flow wiki and takes you through a multiple choice menu from the different templates in options in the wiki which then generates a CLAUDE.pre file."
+  },
+  {
+    "title": "You can now find millions of company, employee, and job data with plain English prompts",
+    "postedBy": "Eric Vyacheslav",
+    "postDate": "1d",
+    "image": "Video demo of Coresignal's AI Query Builder",
+    "description": "You can now find millions of company, employee, and job data with plain English prompts. The Problem: Getting business data meant hours of query writing and setup. The Fix: Coresignal's AI Query Builder. Example: 'Find investment companies in New York with less than 30 employees.' You get access to: ✦ 74M+ company profiles ✦ 823M+ employee profiles ✦ 399M+ job postings"
+  },
+  {
+    "title": "🚀 Some months back, Ola Ozernov-Palchik, Satrajit Ghosh, and I kicked off the KIVA project",
+    "postedBy": "Fabio Catania",
+    "postDate": "1d",
+    "image": "Video showing KIVA project avatar",
+    "description": "🚀 Some months back, Ola Ozernov-Palchik, Satrajit Ghosh, and I kicked off the KIVA project (https://lnkd.in/dBG_VK_h), which investigates a fully remote, avatar-based learning environment."
+  },
+  {
+    "title": "I've been busy this year --",
+    "postedBy": "Vikram Oberoi",
+    "postDate": "2nd",
+    "image": "Link preview with illustration",
+    "description": "I've been busy this year -- I shipped a site in February that breaks down lengthy city council hearings. Anatomy of an AI-Driven Civic Tech Product from maximumnewyork.com"
+  },
+  {
+    "title": "How to find (& vibecode) a $1M business idea:",
+    "postedBy": "Ruben Hassid",
+    "postDate": "1d",
+    "image": "Video thumbnail of Ruben Hassid",
+    "description": "How to find (& vibecode) a $1M business idea: 1. Copy & paste exactly this on Google...."
+  },
+  {
+    "title": "Most people don't realize ChatGPT has hidden operators that can totally change its answers",
+    "postedBy": "Charly Wargnier",
+    "postDate": "1d",
+    "image": "Screenshot showing ChatGPT operators documentation",
+    "description": "Most people don't realize ChatGPT has hidden operators that can totally change its answers."
+  },
+  {
+    "title": "Over the past few years, DoorDash Labs has been building one of the most sophisticated autonomy stacks",
+    "postedBy": "Stanley Tang",
+    "postDate": "2d",
+    "image": "Video about DoorDash autonomy technology",
+    "description": "Over the past few years, DoorDash Labs has been building one of the most sophisticated autonomy stacks designed for the real-world challenges of local delivery...."
+  },
+  {
+    "title": "Startup founders: Chore manages your HR, compliance, finance and equity",
+    "postedBy": "Chore",
+    "postDate": "3w",
+    "image": "Chore promotional image showing diverse team",
+    "description": "Startup founders: Chore manages your HR, compliance, finance and equity so you can focus on what truly matters. Offload HR, compliance, finances and equity from hirechore.com"
+  },
+  {
+    "title": "How a 22-year-old dyslexic dropout created the fastest revenue-growing business in history",
+    "postedBy": "Lenny Rachitsky",
+    "postDate": "2w",
+    "image": "Photo of person in hoodie",
+    "description": "How a 22-year-old dyslexic dropout created the fastest revenue-growing business in history—$1M to $500M in just 17 months...."
+  },
+  {
+    "title": "Design Mode for Cursor",
+    "postedBy": "Tom Krcha",
+    "postDate": "2d",
+    "image": "Screenshot of Cursor design interface",
+    "description": "Design Mode for Cursor. Introducing a new way to design right where you code."
+  },
+  {
+    "title": "The bottleneck has shifted",
+    "postedBy": "Hoenig Clemens",
+    "postDate": "2d",
+    "image": "Black and white artistic image showing bottleneck concept",
+    "description": "The bottleneck has shifted. With Claude Sonnet 4.5's release, I've been reflecting on what this means for engineering teams..."
+  },
+  {
+    "title": "🚨 Nobel laureate & the Godfather of AI, Geoffrey Hinton, just dropped a truth bomb",
+    "postedBy": "Pascal BORNET",
+    "postDate": "1w",
+    "image": "Video of Geoffrey Hinton speaking",
+    "description": "🚨 Nobel laureate & the Godfather of AI, Geoffrey Hinton, just dropped a truth bomb"
+  }
+]
